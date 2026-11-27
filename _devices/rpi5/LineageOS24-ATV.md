@@ -15,12 +15,12 @@ Here's my build of LineageOS 24.0 Android TV for Raspberry Pi 5, Pi 500, and Com
 <span style="color:#FF0000;">Do not mirror my builds!</span> Please post a link to this page instead.
 
 [**lineage-24.0-20261118-UNOFFICIAL-KonstaKANG-rpi5-atv.zip**](https://app.filen.io/#/d/ea72d2e2-6506-4be0-aca2-25a506951733%236a68494167374d4f7456394934766e7a634c6356484d5a6c4836504148745430)  
-sha256:a92c790eb27ad55f6ab0f1bd373e794a8634f1bae635d2e0ba988c458c09b027
+sha256:a44e8e4c197bc26c6ebbe8f84480bbfcc007ba2cfa0a2a4f64883ab8de4496de
 
 <span style="color:#FF0000;">Note!</span> It's not possible to OTA update from builds older than 20260128. Clean installation is required!
 
 [**lineage-24.0-20261118-UNOFFICIAL-KonstaKANG-rpi5-atv-ota.zip**](https://app.filen.io/#/d/efe2a399-7378-4d1b-8a6b-f6d85fe317e6%234876336344696d4e7069393932515f4c5a58564a3252396e74704e3858354652) (recovery flashable OTA package)  
-sha256:293b1c57348de3f0a2f0ebb09fabd2ead652e55c93ac474d54fa5f196f7a2d53
+sha256:15fb0d9356bf72aa58f69ba2adaee95c0cdacdd6b4f24792cf644efa0b0f81cf
 
 **Working:**
 

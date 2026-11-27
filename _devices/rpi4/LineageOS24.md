@@ -15,12 +15,12 @@ Here's my build of LineageOS 24.0 for Raspberry Pi 4 Model B, Pi 400, and Comput
 <span style="color:#FF0000;">Do not mirror my builds!</span> Please post a link to this page instead.
 
 [**lineage-24.0-20261118-UNOFFICIAL-KonstaKANG-rpi4.zip**](https://app.filen.io/#/d/ebb0bb78-a80f-45cd-8492-b8e3b3c56b4e%23376f727a5958317851586d475f7a4b6c5531516b797a6d716e7a6545386f646d)  
-sha256:127efdcf6cec06c019a469c9faef5e8bd96b98cc6cb4c44f082097fa4953bde0
+sha256:303bc1d5042164a7104d3cbfc49803758d24a410a543feba91a1ed02c065d86a
 
 <span style="color:#FF0000;">Note!</span> It's not possible to OTA update from builds older than 20260128. Clean installation is required!
 
 [**lineage-24.0-20261118-UNOFFICIAL-KonstaKANG-rpi4-ota.zip**](https://app.filen.io/#/d/66cd1d2b-73d3-4e45-94d0-48491823665c%23616a33304e3946726d7850587567316d6150626a376d50515f326c7a70705970) (recovery flashable OTA package)  
-sha256:e7a2a1a31e24bd1c87ff3a60ef1e9ac67289093517cd2b9e854b6c99fd24a89c
+sha256:a020031542b52f2a68a58e2cab8c31d82d0f4f63d80be289327518fe20b32dae
 
 **Working:**
 
