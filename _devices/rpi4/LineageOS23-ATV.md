@@ -134,6 +134,15 @@ Q: How to use IR remote?
 
 *You can place a keymap for your remote as /boot/rc_keymap.txt to be automatically loaded on boot. See [available keymaps](https://github.com/lineage-rpi/android_external_ir-keytable/tree/lineage-18.1/rc_keymaps) for reference. You can use ```ir-keytable -p all -t``` in rooted shell to figure out the keycodes for the remote you're using.*
 
+Q: How to use RTC?  
+*A: You can enable the feature by using a settings option found in Settings -> System -> Raspberry Pi settings -> Real time clock.*
+
+*System time is automatically read and set from the RTC on boot once you've enabled the feature. You need to write the system time you want to use to the RTC in rooted shell:*
+
+```
+hwclock -w -f /dev/rtc0
+```
+
 Q: How to use SSH?  
 *A: You can start/stop the built-in SSH server by using a settings option found in Settings -> System -> Raspberry Pi settings -> SSH.*
 
@@ -151,15 +160,6 @@ ssh -i my_private_key root@192.168.0.100
 ```
 
 *It's recommended to disable adb after this.*
-
-Q: How to use RTC?  
-*A: You can enable the feature by using a settings option found in Settings -> System -> Raspberry Pi settings -> Real time clock.*
-
-*System time is automatically read and set from the RTC on boot once you've enabled the feature. You need to write the system time you want to use to the RTC in rooted shell:*
-
-```
-hwclock -w -f /dev/rtc0
-```
 
 Q: How to boot from USB device?  
 *A:*

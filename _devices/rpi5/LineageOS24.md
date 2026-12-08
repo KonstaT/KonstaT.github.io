@@ -110,7 +110,7 @@ Q: My display is not working. I can only see the rainbow screen but no Android b
 *A: This build only supports HDMI displays that report supported resolutions using EDID. 1920x1080 resolution is used by default with this build. You can change value in /boot/resolution.txt to use a different resolution that your display supports. Removing /boot/resolution.txt will use the preferred resolution of your display.*
 
 Q: How to use DSI touchscreen displays?  
-*A: Official Raspberry Pi Touch Displays are automatically detected and require no additional configuration. For third party DSI displays, you can enable required configurations using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
+*A: Official Raspberry Pi Touch Displays are automatically detected and require no additional configuration. You can enable required configurations for third party DSI displays using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
 
 Q: How to use desktop mode on primary display?  
 *A: Enable Settings -> System -> Raspberry Pi settings -> Desktop mode and reboot the device.*

@@ -1,7 +1,7 @@
 ---
 title: AOSP (Android 17)
 subtitle: for Raspberry Pi 5
-date: 2026-10-30
+date: 2026-12-08
 tags: [rpi5, AOSP]
 screenshot: /img/rpi5/AOSP17/Screenshot_20260702-131747.png
 ---
@@ -14,13 +14,13 @@ Here's my build of AOSP (Android 17) for Raspberry Pi 5, Pi 500, and Compute Mod
 
 <span style="color:#FF0000;">Do not mirror my builds!</span> Please post a link to this page instead.
 
-[**AOSP17-20261030-KonstaKANG-rpi5.zip**](https://app.filen.io/#/d/e775343a-fb9d-4745-8e03-a6e7eb5cf1cf%236c6a6e54774e4d4e6174475345475f4672797330416d5568346b6f706d485538)  
-sha256:eaa9dac9d94f0244e09b3d40765395c9a66e363e8f9d6d168ee6103000da03e9
+[**AOSP17-20261208-KonstaKANG-rpi5.zip**](https://app.filen.io/f/8fe83a4b-aa6b-46ba-9662-480db2f73c83#6c634d57582d7747754e324a7173356e64465f34344a657753446f3671676854)  
+sha256:8f309be7cd7c6ad54f1dd2c2d09133ea508f8636bf611a1ae5f7e17584552a1c
 
 <span style="color:#FF0000;">Note!</span> It's not possible to OTA update from builds older than 20251124. Clean installation is required!
 
-[**AOSP17-20261030-KonstaKANG-rpi5-ota.zip**](https://app.filen.io/#/d/e064e9a1-0eb7-42d8-add8-58f937dc0159%2371723368765446743636765546424a53557a305058314664784e5951415a4e47) (recovery flashable OTA package)  
-sha256:4b955744ed2a83338c6fff9c3f8fc7b57e944a1e7f83ceea9e7f105db2a9f3ac
+[**AOSP17-20261208-KonstaKANG-rpi5-ota.zip**](https://app.filen.io/f/66c34c4c-44cd-42a9-9b22-401a11b305a4#4231707737464f354767507549365954566c51485347716d7673527544755f47) (recovery flashable OTA package)  
+sha256:aa7bbc60c417dfa1c964ad861698cc15d9cf862d37259a50df3000b5fba6996d
 
 **Working:**
 
@@ -108,7 +108,7 @@ Q: My display is not working. I can only see the rainbow screen but no Android b
 *A: This build only supports HDMI displays that report supported resolutions using EDID. 1920x1080 resolution is used by default with this build. You can change value in /boot/resolution.txt to use a different resolution that your display supports. Removing /boot/resolution.txt will use the preferred resolution of your display.*
 
 Q: How to use DSI touchscreen displays?  
-*A: You can enable required configurations using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
+*A: Official Raspberry Pi Touch Displays are automatically detected and require no additional configuration. You can enable required configurations for third party DSI displays using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
 
 Q: How to use desktop mode on primary display?  
 *A: Enable Settings -> System -> Raspberry Pi settings -> Desktop mode and reboot the device.*
@@ -207,6 +207,26 @@ Q: How to install Google apps?
 
 ----
 <!--block-->
+
+**8.12. changelog:**
+
+- update to latest AOSP release (Android 17 QPR2 - android-17.0.0_r2)
+- Raspberry Pi settings updates
+  - add none option for audio device (DSI display)
+  - support more waveshare DSI displays
+  - add option for serial console
+  - remove left-handed mouse option (duplicate of Settings -> System -> Mouse -> Swap primary mouse button)
+- various DSI display improvements
+  - auto-detect official Raspberry Pi DSI displays
+  - force display resolution only on HDMI displays
+  - touch to wake on DSI and USB touchscreens
+  - use drm_hwcomposer for adjusting display backlight brightness
+  - support using DSI displays in recovery mode
+- update to FFmpeg 9.0.3
+- update to libcamera v0.8.0
+- update to Mesa 26.3.1
+- update to Linux 6.18.66 kernel and patch known vulnerabilities (CVE-xxxx-xxxx, and more)
+- Android security patch level: 5 December 2026
 
 **30.10. changelog:**
 

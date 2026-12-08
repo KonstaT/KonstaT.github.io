@@ -1,7 +1,7 @@
 ---
 title: AOSP (Android 17)
 subtitle: for Raspberry Pi 4
-date: 2026-10-30
+date: 2026-12-08
 tags: [rpi4, AOSP]
 screenshot: /img/rpi4/AOSP17/Screenshot_20261030-081553.png
 ---
@@ -14,13 +14,13 @@ Here's my build of AOSP (Android 17) for Raspberry Pi 4 Model B, Pi 400, and Com
 
 <span style="color:#FF0000;">Do not mirror my builds!</span> Please post a link to this page instead.
 
-[**AOSP17-20261030-KonstaKANG-rpi4.zip**](https://app.filen.io/#/d/37aa220d-4b57-408c-8fca-cb04714e9445%23445979765041546f515338384243464c6833332d4f6343796d514d63694e7761)  
-sha256:9c02408206053b8bcbf7591a02d8d28d09becf17cfa522f52a945c5f87deb709
+[**AOSP17-20261208-KonstaKANG-rpi4.zip**](https://app.filen.io/f/a1939700-0162-4fd7-9961-6e14f365d4ff#37345931594130574b4543584c49666a397646624a6b326a5844594263635155)  
+sha256:db646807d59b42cfed046386cfda083bc6c7b77fc6568e4c3305b90f35247a8c
 
 <span style="color:#FF0000;">Note!</span> It's not possible to OTA update from builds older than 20251124. Clean installation is required!
 
-[**AOSP17-20261030-KonstaKANG-rpi4-ota.zip**](https://app.filen.io/#/d/c56775a9-d3d8-49c2-804f-caf3601c72d8%237a7935766c5953472d725a5365516b334578494a726c345a6f793470327a6476) (recovery flashable OTA package)  
-sha256:768c5dc60c74dac7ff5f30d56d8017f47f6a46d5d7dd4ea5e4cd2d9b02bed295
+[**AOSP17-20261208-KonstaKANG-rpi4-ota.zip**](https://app.filen.io/f/1b94ba16-b4c0-4620-8219-6a396edda826#434170785a70566d35425039636d633852374a6f4777686d5857613175446859) (recovery flashable OTA package)  
+sha256:677c33730c344fc3b758c5d237c0b03933803f41f1c15c5658b49b11765af133
 
 **Working:**
 
@@ -32,7 +32,7 @@ sha256:768c5dc60c74dac7ff5f30d56d8017f47f6a46d5d7dd4ea5e4cd2d9b02bed295
 - GPS (using external USB modules e.g. U-Blox 7)
 - Ethernet
 - Hardware accelerated graphics (V3D, OpenGL & Vulkan)
-- Hardware video decoding (H.265 decoding)
+- Hardware video decoding & encoding (H.265 decoding, H.264 decoding & encoding)
 - HDMI display (and HDMI-CEC)
 - I2C
 - IR remotes (using external GPIO IR modules e.g. TSOP4838)
@@ -47,7 +47,6 @@ sha256:768c5dc60c74dac7ff5f30d56d8017f47f6a46d5d7dd4ea5e4cd2d9b02bed295
 
 **Issues:**
 
-- H.264 hardware video decoding & encoding is not supported
 - Various issues with CSI camera modules
 - SELinux is in permissive mode
 - Encrypting userdata is not supported
@@ -108,7 +107,7 @@ Q: My display is not working. I can only see the rainbow screen but no Android b
 *A: This build only supports HDMI displays that report supported resolutions using EDID. 1920x1080 resolution is used by default with this build. You can change value in /boot/resolution.txt to use a different resolution that your display supports. Removing /boot/resolution.txt will use the preferred resolution of your display.*
 
 Q: How to use DSI touchscreen displays?  
-*A: You can enable required configurations using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
+*A: Official Raspberry Pi Touch Displays are automatically detected and require no additional configuration. You can enable required configurations for third party DSI displays using a settings option found in Settings -> System -> Raspberry Pi settings -> DSI display. You need to disconnect any HDMI display when using the DSI display.*
 
 Q: How to use desktop mode on primary display?  
 *A: Enable Settings -> System -> Raspberry Pi settings -> Desktop mode and reboot the device.*
@@ -220,6 +219,26 @@ Q: How to install Google apps?
 
 ----
 <!--block-->
+
+**8.12. changelog:**
+
+- update to latest AOSP release (Android 17 QPR2 - android-17.0.0_r2)
+- bring back H.264 hardware decoding/encoding
+- Raspberry Pi settings updates
+  - add none option for audio device (DSI display)
+  - support more waveshare DSI displays
+  - remove left-handed mouse option (duplicate of Settings -> System -> Mouse -> Swap primary mouse button)
+- various DSI display improvements
+  - auto-detect official Raspberry Pi DSI displays
+  - force display resolution only on HDMI displays
+  - touch to wake on DSI and USB touchscreens
+  - use drm_hwcomposer for adjusting display backlight brightness
+  - support using DSI displays in recovery mode
+- update to FFmpeg 9.0.3
+- update to libcamera v0.8.0
+- update to Mesa 26.3.1
+- update to Linux 6.18.66 kernel and patch known vulnerabilities (CVE-xxxx-xxxx, and more)
+- Android security patch level: 5 December 2026
 
 **30.10. changelog:**
 
