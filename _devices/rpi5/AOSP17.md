@@ -177,7 +177,7 @@ Q: Settings -> Storage shows total system size of 15.5 GB. There's unallocated s
 Q: How to install Widevine L3?  
 *A:*
 
-1. Download [KonstaKANG-rpi-widevine-17.zip](https://app.filen.io/#/d/91465e0d-19d2-4a80-8820-24afe9845dfb%23366d4a48516b595636785f74784b7a46446b683054684f79314f6e6b68683745) (sha256:fdd225c8704f35876d5f32dd6457b152ca56738cbbfc3373c00978e7a1914b66) and save it to your device's internal storage or use an external USB drive
+1. Download [KonstaKANG-rpi-widevine-17.zip](https://app.filen.io/f/47c22dba-dd3d-4ea0-9563-7b5f3052d0a1#306b58476c6c5366547667424b2d6974707373323732466a5141774274342d7a) (sha256:5d460544b1c5932e193b2b944b53e7f395f175200f60d7fdf80e298e01c3fe54) and save it to your device's internal storage or use an external USB drive
 2. Boot to recovery mode (see FAQ)
 3. Install KonstaKANG-rpi-widevine-17.zip from your selected storage
 4. Boot out of recovery mode
